@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/notes.ts","./src/progress.ts","./src/songs.ts","./src/vite-env.d.ts","./src/audio/piano.ts","./src/components/Keyboard.tsx","./src/components/Staff.tsx","./src/midi/bus.ts","./src/midi/useMidi.ts","./src/screens/FreePlay.tsx","./src/screens/Home.tsx","./src/screens/Learn.tsx"],"version":"5.9.3"}

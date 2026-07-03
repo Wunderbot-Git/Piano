@@ -4,7 +4,27 @@ Projekt: Eine Klavier-Lernapp für eine 9-Jährige, nutzbar auf einem Samsung-Ta
 
 ## Status
 
-📋 **Recherche-Phase** — Marktanalyse, Feature-Konzept und Technik-Vorschlag liegen vor:
+🎹 **MVP „Klavierheldin" ist gebaut** — eine PWA mit:
+
+- **MIDI-Anbindung** (Web MIDI API): Keyboard per USB-Kabel oder Bluetooth ans Tablet, Verbindungsstatus auf der Startseite
+- **Lern-Modus mit Warte-Modus**: Farbige Noten mit Buchstaben auf echten Notenlinien; die Melodie läuft erst weiter, wenn die richtige Taste kommt; falsche Tasten blinken rot
+- **4 Kinderlieder** (Alle meine Entchen, Hänschen klein, Bruder Jakob, Ode an die Freude) mit Liedtext unter den Noten
+- **Sterne-Bewertung** (1–3 ⭐) mit gespeichertem Bestwert pro Lied
+- **Bildschirm-Klaviatur** mit Klang — funktioniert auch ganz ohne Keyboard
+- **Freies Spiel** und als PWA installierbar („Zum Startbildschirm hinzufügen")
+
+### Starten
+
+```bash
+npm install
+npm run dev -- --host   # dann die angezeigte URL am Tablet öffnen (gleiches WLAN)
+```
+
+Für die Nutzung auf dem Tablet: Repo auf GitHub Pages deployen (Workflow liegt bei, in den Repo-Einstellungen unter *Pages* die Quelle „GitHub Actions" wählen) — Web MIDI braucht HTTPS, Pages liefert das. Dann in Chrome öffnen und „Zum Startbildschirm hinzufügen".
+
+## Recherche
+
+📋 Marktanalyse, Feature-Konzept und Technik-Vorschlag:
 
 | Dokument | Inhalt |
 |---|---|
